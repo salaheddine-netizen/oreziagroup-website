@@ -1,6 +1,6 @@
 # OREZIA GROUP
 
-> OREZIA GROUP est une entreprise de traitement des nuisibles basée à Tanger (Maroc). Elle intervient chez les particuliers et les professionnels à Tanger et dans la région Tanger-Tétouan-Al Hoceïma (Tétouan, M'diq, Fnideq, Asilah, Larache), et ailleurs au Maroc selon la mission. Services : dératisation, désinsectisation (cafards, blatte germanique, punaises de lit, fourmis, mouches, moustiques), désinfection, désodorisation, déreptilisation, nettoyage professionnel, vente et installation d'extincteurs. Diagnostic gratuit sur place. Produits utilisés avec AMM du Ministère de la Santé.
+> OREZIA GROUP est une entreprise de traitement des nuisibles basée à Tanger (Maroc). Elle intervient chez les particuliers et les professionnels à Tanger et dans la région Tanger-Tétouan-Al Hoceïma (Tétouan, Martil, M'diq, Fnideq, Asilah, Larache, Ksar el-Kébir, Ksar es-Seghir), et ailleurs au Maroc selon la mission. Services : dératisation, désinsectisation (cafards, blatte germanique, punaises de lit, fourmis, mouches, moustiques), désinfection, désodorisation, déreptilisation, nettoyage professionnel, vente et installation d'extincteurs. Diagnostic gratuit sur place. Produits utilisés avec AMM du Ministère de la Santé.
 
 OREZIA GROUP شركة لمكافحة الحشرات والقوارض مقرها طنجة (المغرب)، تتدخل لدى الأفراد والمهنيين في طنجة وجهة طنجة تطوان الحسيمة: مكافحة الصراصير والصرصور الألماني، بق الفراش، الفئران والجرذان، التطهير والتعقيم، التنظيف المهني، وبيع وتركيب طفايات الحريق. التشخيص مجاني.
 
@@ -25,10 +25,22 @@ OREZIA GROUP شركة لمكافحة الحشرات والقوارض مقرها 
 - [Traitement des punaises de lit à Tanger](https://oreziagroup.com/traitement-punaises-de-lit-tanger.html): signes, traitement du logement, FAQ
 - [Extincteurs et sécurité incendie à Tanger](https://oreziagroup.com/extincteurs.html): catalogue, installation, entretien, devis
 
+## Villes de la région (pages locales)
+
+- [Traitement des nuisibles à Tétouan et Martil](https://oreziagroup.com/traitement-nuisibles-tetouan.html) / [تطوان ومرتيل](https://oreziagroup.com/traitement-nuisibles-tetouan-ar.html)
+- [Traitement des nuisibles à M'diq, Cabo Negro et Kabila](https://oreziagroup.com/traitement-nuisibles-mdiq.html) / [المضيق وكابو نيكرو](https://oreziagroup.com/traitement-nuisibles-mdiq-ar.html)
+- [Traitement des nuisibles à Fnideq et Restinga Smir](https://oreziagroup.com/traitement-nuisibles-fnideq.html) / [الفنيدق](https://oreziagroup.com/traitement-nuisibles-fnideq-ar.html)
+- [Traitement des nuisibles à Larache](https://oreziagroup.com/traitement-nuisibles-larache.html) / [العرائش](https://oreziagroup.com/traitement-nuisibles-larache-ar.html)
+- [Traitement des nuisibles à Asilah](https://oreziagroup.com/traitement-nuisibles-asilah.html) / [أصيلة](https://oreziagroup.com/traitement-nuisibles-asilah-ar.html)
+- [Traitement des nuisibles à Ksar el-Kébir](https://oreziagroup.com/traitement-nuisibles-ksar-el-kebir.html) / [القصر الكبير](https://oreziagroup.com/traitement-nuisibles-ksar-el-kebir-ar.html)
+- [Traitement des nuisibles à Ksar es-Seghir et Tanger Med](https://oreziagroup.com/traitement-nuisibles-ksar-es-seghir.html) / [القصر الصغير وطنجة المتوسط](https://oreziagroup.com/traitement-nuisibles-ksar-es-seghir-ar.html)
+
 ## Blog (conseils)
 
 - [Comment se débarrasser des cafards à la maison à Tanger](https://oreziagroup.com/blog/comment-se-debarrasser-des-cafards-tanger.html): pourquoi les cafards s'installent à Tanger, blatte germanique ou américaine, 7 gestes à faire soi-même, erreurs à éviter, quand appeler un professionnel, FAQ
 
+- [Hôtels, restaurants et locations de la côte nord : préparer la saison contre les nuisibles](https://oreziagroup.com/blog/preparer-saison-ete-nuisibles-hotels-restaurants-nord.html)
+- [وجد الفندق والمطعم والدار قبل الصيف](https://oreziagroup.com/blog/wajjed-l-hotel-o-dar-qbel-sif-tetouan-mdiq-fnideq.html)
 - [كيفاش تتخلص من سراق الزيت (الصراصير) فالدار بطنجة](https://oreziagroup.com/blog/kifach-tatkhalas-mn-sraq-zit-tanger.html)
 - [التخلص من الفيران والطوبات فالدار والمحل: دليل لطنجة وتطوان والشمال](https://oreziagroup.com/blog/tatkhalas-mn-l-firan-tanger-tetouan.html)
 - [بق الفراش (البق) فطنجة: كيفاش تعرفو وتتخلص منو](https://oreziagroup.com/blog/baq-lfrach-tanger-kifach-taarfo-o-tatkhalas-mno.html)
