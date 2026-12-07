@@ -9,12 +9,14 @@
   };
   const menu = document.querySelector('.menu-toggle');
   const nav = document.querySelector('#navigation');
-  const closeMenu = () => { nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); };
+  const closeMenu = () => { if (!nav || !menu) return; nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); };
+  if (menu && nav) {
   menu.addEventListener('click', () => { const open = menu.getAttribute('aria-expanded') !== 'true'; menu.setAttribute('aria-expanded', String(open)); nav.classList.toggle('open', open); });
   nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { closeMenu(); menu.focus(); } });
   document.addEventListener('click', e => { if (!e.target.closest('header')) closeMenu(); });
   window.matchMedia('(min-width:901px)').addEventListener('change', closeMenu);
+  }
   const phone = /^\+?[\d ()-]{8,20}$/.test(config.phone || '') ? config.phone : '';
   const whatsapp = /^\d{8,15}$/.test(config.whatsapp || '') ? config.whatsapp : '';
   const email = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(config.email || '') ? config.email : '';
@@ -35,7 +37,7 @@
     { environment: 'Bureaux & commerces', title: 'Un lieu de travail et d’accueil à préserver.', description: 'Espaces de travail, réserves et points de passage : Orezia adapte son approche aux usages des locaux pour répondre aux besoins d’hygiène et de maîtrise des nuisibles.', points: ['Accueil & circulation', 'Réserves & espaces de pause', 'Entretien des locaux'] },
     { environment: 'Particuliers', title: 'Retrouvez la maîtrise de votre espace de vie.', description: 'Cuisine, chambres, dépendances ou extérieurs : le diagnostic aide à comprendre la situation et à choisir un traitement adapté au logement et aux signes observés.', points: ['Logements & dépendances', 'Identification du problème', 'Recommandations adaptées'] }
   ];
-  const sectorButtons = [...document.querySelectorAll('[data-sector]')];
+  const sectorButtons = document.querySelector('#sector-panel') ? [...document.querySelectorAll('[data-sector]')] : [];
   const selectSector = index => {
     const sector = sectors[index];
     sectorButtons.forEach((button, i) => { button.setAttribute('aria-selected', String(i === index)); button.tabIndex = i === index ? 0 : -1; });
@@ -59,15 +61,17 @@
       if (next !== undefined) { event.preventDefault(); selectSector(next); sectorButtons[next].focus(); }
     });
   });
-  const selectLinkedSector = () => { if (window.location.hash === '#particuliers') selectSector(4); };
+  const selectLinkedSector = () => { if (sectorButtons.length && window.location.hash === '#particuliers') selectSector(4); };
   window.addEventListener('hashchange', selectLinkedSector);
   selectLinkedSector();
+  if (form) {
   const status = document.querySelector('#form-status');
   const send = document.querySelector('#send-email');
+  const sendWa = document.querySelector('#send-whatsapp');
   const requestCopy = document.querySelector('#request-copy');
   const requestSummary = document.querySelector('#request-summary');
   const copyStatus = document.querySelector('#copy-status');
-  const invalidate = () => { status.textContent = ''; send.hidden = true; send.removeAttribute('href'); requestCopy.hidden = true; requestSummary.value = ''; copyStatus.textContent = ''; };
+  const invalidate = () => { status.textContent = ''; send.hidden = true; if (sendWa) { sendWa.hidden = true; sendWa.removeAttribute('href'); } send.removeAttribute('href'); requestCopy.hidden = true; requestSummary.value = ''; copyStatus.textContent = ''; };
   form.addEventListener('input', invalidate);
   form.addEventListener('change', invalidate);
   document.querySelectorAll('[data-environment], [data-service]').forEach(link => link.addEventListener('click', () => {
@@ -91,13 +95,15 @@
       const body = `Demande de diagnostic gratuit\n\nNom : ${values.name}\nEntreprise : ${values.company || 'Non précisée'}\nTéléphone : ${values.phone}\nEmail : ${values.email}\nEnvironnement : ${values.environment}\nVille : ${values.city}\nBesoin : ${values.service}\n\n${values.message}\n\nAccord donné pour être recontacté au sujet de cette demande.`;
       send.href = `mailto:${email}?subject=${encodeURIComponent('Demande de diagnostic gratuit — Orezia')}&body=${encodeURIComponent(body)}`;
       send.hidden = false;
+      if (sendWa && whatsapp) { sendWa.href = 'https://wa.me/' + whatsapp + '?text=' + encodeURIComponent(body); sendWa.target = '_blank'; sendWa.rel = 'noopener noreferrer'; sendWa.hidden = false; }
       requestSummary.value = body;
       requestCopy.hidden = false;
-      status.textContent = 'Votre demande est prête. Ouvrez votre messagerie pour l’envoyer à contact@oreziagroup.com. Si aucune messagerie ne s’ouvre, copiez le texte ci-dessous. Aucun message n’a encore été envoyé.';
+      status.textContent = document.documentElement.lang === 'ar' ? 'طلبك جاهز. أرسله عبر واتساب أو البريد الإلكتروني. لم يتم إرسال أي رسالة بعد.' : 'Votre demande est prête. Envoyez-la sur WhatsApp ou par email. Aucun message n\'a encore été envoyé.';
     }
     status.focus();
   });
   form.elements.phone.addEventListener('input', () => form.elements.phone.setCustomValidity(''));
   form.elements.message.addEventListener('input', () => form.elements.message.setCustomValidity(''));
-  document.querySelector('#year').textContent = new Date().getFullYear();
+  }
+  const year = document.querySelector('#year'); if (year) year.textContent = new Date().getFullYear();
 })();
