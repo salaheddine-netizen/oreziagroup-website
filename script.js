@@ -105,5 +105,22 @@
   form.elements.phone.addEventListener('input', () => form.elements.phone.setCustomValidity(''));
   form.elements.message.addEventListener('input', () => form.elements.message.setCustomValidity(''));
   }
+
+  const slider = document.querySelector('.hero-slider');
+  if (slider) {
+    const slides = [...slider.querySelectorAll('.hero-slide')], labels = [...slider.querySelectorAll('.hero-slide-label')], dots = [...slider.querySelectorAll('.hero-dot')];
+    let current = 0, timer = null;
+    const show = i => { current = (i + slides.length) % slides.length; [slides, labels, dots].forEach(list => list.forEach((el, k) => el.classList.toggle('is-active', k === current))); dots.forEach((d, k) => d.setAttribute('aria-pressed', String(k === current))); };
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const start = () => { if (!reduce && !timer) timer = setInterval(() => show(current + 1), 5000); };
+    const stop = () => { clearInterval(timer); timer = null; };
+    dots.forEach((d, k) => d.addEventListener('click', () => { show(k); stop(); start(); }));
+    slider.addEventListener('mouseenter', stop); slider.addEventListener('mouseleave', start);
+    slider.addEventListener('focusin', stop); slider.addEventListener('focusout', start);
+    let x0 = null; slider.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+    slider.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) { show(current + (dx < 0 ? 1 : -1)); stop(); start(); } x0 = null; });
+    document.addEventListener('visibilitychange', () => document.hidden ? stop() : start());
+    start();
+  }
   const year = document.querySelector('#year'); if (year) year.textContent = new Date().getFullYear();
 })();
