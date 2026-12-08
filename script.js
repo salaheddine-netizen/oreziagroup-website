@@ -25,7 +25,7 @@
   document.querySelectorAll('[data-channel]').forEach(link => {
     const channel = link.dataset.channel;
     if (contacts[channel]) {
-      link.href = channel === 'phone' ? 'tel:' + phone.replace(/[ ()-]/g, '') : 'https://wa.me/' + whatsapp;
+      link.href = channel === 'phone' ? 'tel:' + phone.replace(/[ ()-]/g, '') : 'https://wa.me/' + whatsapp + (link.search || '');
       if (channel === 'whatsapp') { link.target = '_blank'; link.rel = 'noopener noreferrer'; }
     }
   });
