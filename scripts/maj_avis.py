@@ -80,6 +80,11 @@ def appliquer(nb, note):
          f"تقييم {note_court} من 5 على Google، {nb} {mot_ar}"),
         (r"[\d,]+ على Google · (?:أكثر من )?\d+ (?:تقييماً|تقييمات|تقييم)",
          f"{note_txt} على Google · {nb} {mot_ar}"),
+        # Badge anglais (en.html)
+        (r"rated [\d.]+ out of 5 on Google, \d+ reviews",
+         f"rated {note_court.replace(',', '.')} out of 5 on Google, {nb} reviews"),
+        (r"[\d.]+ on Google · \d+ customer reviews",
+         f"{note_txt.replace(',', '.')} on Google · {nb} customer reviews"),
         # llms.txt
         (r"note [\d,]+ sur (?:plus de )?\d+ avis \([^)]*\)",
          f"note {note_txt} sur {nb} avis ({mois})"),
