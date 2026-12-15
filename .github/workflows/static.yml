@@ -29,6 +29,8 @@ jobs:
           GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
           GOOGLE_PLACE_ID: ${{ vars.GOOGLE_PLACE_ID }}
         run: python3 scripts/maj_avis.py
+      - name: Retirer les fichiers internes du site publie
+        run: rm -rf LIRE-MOI.md scripts
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
