@@ -7,8 +7,18 @@
   </url>
   <url>
     <loc>https://oreziagroup.com/en.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oreziagroup.com/qui-sommes-nous.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://oreziagroup.com/qui-sommes-nous-ar.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://oreziagroup.com/ar.html</loc>
@@ -350,7 +360,7 @@
   </url>
   <url>
     <loc>https://oreziagroup.com/avis-clients.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
