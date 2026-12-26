@@ -468,7 +468,7 @@ header .wrap.header { position: relative; overflow: visible; }
     if (title && title.innerHTML!==item.title) title.innerHTML=item.title;
     if (desc && desc.textContent!==item.desc) desc.textContent=item.desc;
     if (pts && [...pts.querySelectorAll('li')].map(x=>x.textContent).join('|')!==item.points.join('|')) {
-      pts.replaceChildren(...item.points.map(x=>{const li=document.createElement('li');li.textContent=x;return li;}));
+      pts.textContent='';item.points.forEach(x=>{const li=document.createElement('li');li.textContent=x;pts.appendChild(li);});
     }
     if (cta && cta.textContent!==item.cta) cta.textContent=item.cta;
   }
