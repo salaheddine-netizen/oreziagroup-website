@@ -63,9 +63,7 @@ a.image-label{display:block;text-decoration:none}
 @media(min-width:901px){.menu-toggle{gap:15px;align-items:center;background:transparent;border:1px solid var(--green);padding:9px 14px;color:var(--green);cursor:pointer}}
 
 /* Pages piscine : meme design que le site, palette eau et piscine */
-.hero-visual{position:relative;overflow:hidden}
-.image-label{left:0;right:auto;top:auto;bottom:0;max-width:100%;background:linear-gradient(to top,#0b3d4ee8,#0b3d4e00);color:#fff;box-shadow:none;padding:70px 28px 26px;text-align:left}
+.image-label{left:0;right:auto;top:auto;bottom:0;max-width:100%;box-sizing:border-box;background:linear-gradient(to top,#0b3d4ee8,#0b3d4e00);color:#fff;box-shadow:none;padding:70px 28px 26px;text-align:left}
 .image-label>span{display:block;background:none;color:#e4f6fa;font-size:.72rem;letter-spacing:.14em;margin:0 0 8px;padding:0}
 .image-label strong{display:block;color:#fff;font-size:clamp(1.25rem,2vw,1.6rem);line-height:1.25;font-weight:500}
 [dir=rtl] .image-label{left:auto;right:0;text-align:right}
-[dir=rtl] .hero-visual>img{border-radius:5px 160px 5px 5px}
