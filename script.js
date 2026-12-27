@@ -15,7 +15,8 @@
   nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { closeMenu(); menu.focus(); } });
   document.addEventListener('click', e => { if (!e.target.closest('header')) closeMenu(); });
-  window.matchMedia('(min-width:901px)').addEventListener('change', closeMenu);
+  const wide = window.matchMedia('(min-width:901px)');
+  if (wide.addEventListener) wide.addEventListener('change', closeMenu); else if (wide.addListener) wide.addListener(closeMenu); // anciens iPhone (avant iOS 14)
   }
   const phone = /^\+?[\d ()-]{8,20}$/.test(config.phone || '') ? config.phone : '';
   const whatsapp = /^\d{8,15}$/.test(config.whatsapp || '') ? config.whatsapp : '';
@@ -46,7 +47,8 @@
     document.querySelector('#sector-description').textContent = sector.description;
     document.querySelector('#sector-number').textContent = String(index + 1).padStart(2, '0');
     const points = document.querySelector('#sector-points');
-    points.replaceChildren(...sector.points.map(text => { const li = document.createElement('li'); li.textContent = text; return li; }));
+    points.textContent = '';
+    sector.points.forEach(text => { const li = document.createElement('li'); li.textContent = text; points.appendChild(li); });
     document.querySelector('#sector-cta').dataset.environment = sector.environment;
     document.querySelector('#sector-cta').textContent = index === 4 ? 'Demander un diagnostic pour mon logement' : 'Demander un diagnostic pour mon établissement';
   };
