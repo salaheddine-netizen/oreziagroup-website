@@ -69,3 +69,4 @@ a.image-label{display:block;text-decoration:none}
 [dir=rtl] .image-label{left:auto;right:0;text-align:right}
 .hero-visual .image-label{left:0;right:auto;margin:0;width:auto;max-width:100%;transform:none}
 [dir=rtl] .hero-visual .image-label{left:0;right:auto;text-align:right}
+.brand{background:#e4f6fa}
