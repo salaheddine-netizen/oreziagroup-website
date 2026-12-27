@@ -67,3 +67,5 @@ a.image-label{display:block;text-decoration:none}
 .image-label>span{display:block;background:none;color:#e4f6fa;font-size:.72rem;letter-spacing:.14em;margin:0 0 8px;padding:0}
 .image-label strong{display:block;color:#fff;font-size:clamp(1.25rem,2vw,1.6rem);line-height:1.25;font-weight:500}
 [dir=rtl] .image-label{left:auto;right:0;text-align:right}
+.hero-visual .image-label{left:0;right:auto;margin:0;width:auto;max-width:100%;transform:none}
+[dir=rtl] .hero-visual .image-label{left:0;right:auto;text-align:right}
